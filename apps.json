@@ -16,13 +16,13 @@
         "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/screen3.png",
         "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/screen4.png"
       ],
-      "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0/SchoolPilot.ipa",
+      "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0.0/SchoolPilot.ipa",
       "versions": [
         {
-          "version": "1.0",
+          "version": "1.0.0",
           "date": "2026-12-04",
           "localizedDescription": "Initial release",
-          "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0/SchoolPilot.ipa",
+          "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0.0/SchoolPilot.ipa",
           "size": 18350080
         }
       ]
