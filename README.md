@@ -1,27 +1,57 @@
 # SchoolPilot
 
-A school planner built with Expo, React Native, TypeScript, and Expo Router. Choose Light, Dark, or System appearance and switch between English and Ukrainian in Settings.
+SchoolPilot — это приложение для школьников, которое помогает следить за расписанием, домашними заданиями и успеваемостью.
 
-## Run the app
+## Возможности
+
+- Расписание уроков на неделю
+- Домашние задания с отметками о выполнении
+- Календарь с быстрым переходом по дням
+- Таймер фокуса для подготовки к урокам
+- Достижения за прогресс
+- Тёмная и светлая темы
+
+## Технологии
+
+- Expo / React Native
+- TypeScript
+- React Navigation / Expo Router
+- AsyncStorage для локальных данных
+
+## Как запустить
+
+1. Установи Node.js 18 или новее.
+2. Склонируй репозиторий:
+
+```bash
+git clone [https://github.com/mishaaaak/SchoolPilot.git](https://github.com/mishaaaak/SchoolPilot.git)
+cd SchoolPilot
+```
+
+3. Установи зависимости:
 
 ```bash
 npm install
+```
+
+4. Запусти проект:
+
+```bash
 npx expo start
 ```
 
-## Planner features
+5. Отсканируй QR-код камерой телефона через приложение Expo Go.
 
-- Today overview with the next lesson, homework due today, and reminders
-- Monday-Friday timetable with editable lessons
-- Color-coded lessons and homework with an eight-color subject palette
-- Homework tracking, due-date sorting, and an active completion streak
-- 25/5 Pomodoro focus timer with locally saved completed-work statistics and a 7-day chart
-- Persisted English and Ukrainian interface language with localized reminders
+## Сборка IPA
 
-Planner data and the appearance preference are stored locally with AsyncStorage. To install it in an Expo project, run:
+В репозитории есть GitHub Actions workflow, который собирает неподписанный IPA-файл.
 
-```bash
-npx expo install @react-native-async-storage/async-storage
-```
+1. Перейди во вкладку **Actions**.
+2. Открой запуск **Build unsigned IPA**.
+3. Внизу страницы в разделе **Artifacts** скачай `SchoolPilot-unsigned-ipa`.
+4. Распакуй архив — внутри будет `SchoolPilot.ipa`.
+5. Подпиши и установи IPA через ESign или другой инструмент.
 
-Local notifications are scheduled 10 minutes before lessons and at 9:00 AM on homework due dates. Notification permission is requested when there are reminders to schedule. Local notifications are available in Expo Go on iOS and Android, but not in web browsers. This app does not use remote notifications.
+## Лицензия
+
+Проект распространяется по лицензии MIT. Подробности — в файле `LICENSE`.
