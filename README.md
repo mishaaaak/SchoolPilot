@@ -1,57 +1,57 @@
 # SchoolPilot
 
-SchoolPilot — это приложение для школьников, которое помогает следить за расписанием, домашними заданиями и успеваемостью.
+SchoolPilot is an app for students that helps them keep track of their schedule, homework, and progress.
 
-## Возможности
+## Features
 
-- Расписание уроков на неделю
-- Домашние задания с отметками о выполнении
-- Календарь с быстрым переходом по дням
-- Таймер фокуса для подготовки к урокам
-- Достижения за прогресс
-- Тёмная и светлая темы
+- Weekly class schedule
+- Homework tracking with completion status
+- Calendar with quick day navigation
+- Focus timer for studying
+- Achievements for progress
+- Dark and light themes
 
-## Технологии
+## Tech Stack
 
 - Expo / React Native
 - TypeScript
 - React Navigation / Expo Router
-- AsyncStorage для локальных данных
+- AsyncStorage for local data
 
-## Как запустить
+## How to Run
 
-1. Установи Node.js 18 или новее.
-2. Склонируй репозиторий:
+1. Install Node.js 18 or newer.
+2. Clone the repository:
 
 ```bash
 git clone [https://github.com/mishaaaak/SchoolPilot.git](https://github.com/mishaaaak/SchoolPilot.git)
 cd SchoolPilot
 ```
 
-3. Установи зависимости:
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-4. Запусти проект:
+4. Start the project:
 
 ```bash
 npx expo start
 ```
 
-5. Отсканируй QR-код камерой телефона через приложение Expo Go.
+5. Scan the QR code with the Expo Go app on your phone.
 
-## Сборка IPA
+## Building the IPA
 
-В репозитории есть GitHub Actions workflow, который собирает неподписанный IPA-файл.
+This repository includes a GitHub Actions workflow that builds an unsigned IPA file.
 
-1. Перейди во вкладку **Actions**.
-2. Открой запуск **Build unsigned IPA**.
-3. Внизу страницы в разделе **Artifacts** скачай `SchoolPilot-unsigned-ipa`.
-4. Распакуй архив — внутри будет `SchoolPilot.ipa`.
-5. Подпиши и установи IPA через ESign или другой инструмент.
+1. Go to the **Actions** tab.
+2. Open the **Build unsigned IPA** run.
+3. Scroll down to the **Artifacts** section and download `SchoolPilot-unsigned-ipa`.
+4. Unzip the archive — inside you will find `SchoolPilot.ipa`.
+5. Sign and install the IPA using ESign, AltStore, or another sideloading tool.
 
-## Лицензия
+## License
 
-Проект распространяется по лицензии MIT. Подробности — в файле `LICENSE`.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
