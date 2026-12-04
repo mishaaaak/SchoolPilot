@@ -1,0 +1,25 @@
+{
+  "name": "SchoolPilot Source",
+  "identifier": "com.mishaaaak.source",
+  "sourceURL": "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/apps.json",
+  "apps": [
+    {
+      "name": "SchoolPilot",
+      "bundleIdentifier": "com.mishaaaak.schoolpilot",
+      "developerName": "mishaaaak",
+      "subtitle": "Школьный календарь и планировщик",
+      "localizedDescription": "SchoolPilot помогает вести расписание и учебные дела.",
+      "iconURL": "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/icon.png",
+      "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0/SchoolPilot.ipa",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-04",
+          "localizedDescription": "Первый релиз",
+          "downloadURL": "https://github.com/mishaaaak/SchoolPilot/releases/download/v1.0/SchoolPilot.ipa",
+          "size": 18350080
+        }
+      ]
+    }
+  ]
+}
