@@ -1,6 +1,6 @@
 {
   "name": "SchoolPilot Source",
-  "identifier": "com.mishaaaak.source",
+  "identifier": "com.mishaaaak.source.v2",
   "sourceURL": "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/apps.json",
   "apps": [
     {
@@ -9,7 +9,7 @@
       "developerName": "mishaaaak",
       "subtitle": "School calendar and planner",
       "localizedDescription": "SchoolPilot helps manage your schedule and school tasks.",
-      "iconURL": "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/icon_v2.png",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/screen1.png",
         "https://raw.githubusercontent.com/mishaaaak/SchoolPilot/main/screen2.png",
